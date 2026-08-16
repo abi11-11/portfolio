@@ -1,0 +1,192 @@
+:root {
+  /* Fluent UI / OneDrive Inspired Color Palette */
+  --color-brand: #0f6cbd;
+  --color-brand-hover: #115ea3;
+  --color-brand-pressed: #0f548c;
+  
+  --color-neutral-background-1: #ffffff;
+  --color-neutral-background-2: #faf9f8;
+  --color-neutral-background-3: #f3f2f1;
+  
+  --color-neutral-foreground-1: #242424;
+  --color-neutral-foreground-2: #616161;
+  --color-neutral-foreground-3: #424242;
+  
+  --color-subtle-background-hover: #f3f2f1;
+  
+  /* Borders & Shadows */
+  --color-neutral-stroke-1: #d1d1d1;
+  --color-neutral-stroke-2: #e0e0e0;
+  
+  --shadow-4: 0 1.6px 3.6px 0 rgba(0, 0, 0, 0.132), 0 0.3px 0.9px 0 rgba(0, 0, 0, 0.108);
+  --shadow-8: 0 3.2px 7.2px 0 rgba(0, 0, 0, 0.132), 0 0.6px 1.8px 0 rgba(0, 0, 0, 0.108);
+  --shadow-16: 0 6.4px 14.4px 0 rgba(0, 0, 0, 0.132), 0 1.2px 3.6px 0 rgba(0, 0, 0, 0.108);
+  
+  /* Border Radius */
+  --border-radius-medium: 4px;
+  --border-radius-large: 8px;
+  
+  /* Typography */
+  --font-family-base: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family-base);
+  background-color: var(--color-neutral-background-2);
+  color: var(--color-neutral-foreground-1);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-neutral-foreground-1);
+  font-weight: 600;
+}
+
+a {
+  color: var(--color-brand);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--color-brand-hover);
+  text-decoration: underline;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Layout Utilities */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* App Layout */
+.app-header {
+  background-color: var(--color-neutral-background-1);
+  box-shadow: var(--shadow-4);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: 60px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--color-brand);
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-link {
+  color: var(--color-neutral-foreground-2);
+  font-weight: 500;
+  padding: 0.5rem;
+  border-radius: var(--border-radius-medium);
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-link:hover {
+  background-color: var(--color-subtle-background-hover);
+  color: var(--color-neutral-foreground-1);
+  text-decoration: none;
+}
+
+/* Fluent Card Component */
+.fluent-card {
+  background: var(--color-neutral-background-1);
+  border: 1px solid var(--color-neutral-stroke-2);
+  border-radius: var(--border-radius-large);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-4);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.fluent-card:hover {
+  box-shadow: var(--shadow-8);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1rem;
+  border-radius: var(--border-radius-medium);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+  gap: 0.5rem;
+}
+
+.btn-primary {
+  background-color: var(--color-brand);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-brand-hover);
+  text-decoration: none;
+  color: white;
+}
+
+.btn-primary:active {
+  background-color: var(--color-brand-pressed);
+}
+
+.btn-secondary {
+  background-color: var(--color-neutral-background-1);
+  color: var(--color-neutral-foreground-1);
+  border: 1px solid var(--color-neutral-stroke-1);
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-subtle-background-hover);
+  text-decoration: none;
+}
+
+/* Utility classes */
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-center { justify-content: center; }
+.gap-2 { gap: 0.5rem; }
+.gap-4 { gap: 1rem; }
+.mt-4 { margin-top: 1rem; }
+.text-center { text-align: center; }
+.text-muted { color: var(--color-neutral-foreground-2); }

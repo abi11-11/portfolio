@@ -1,0 +1,59 @@
+.contact-container {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.contact-text {
+  color: var(--color-neutral-foreground-2);
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  width: 100%;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--color-neutral-background-2);
+  border-radius: var(--border-radius-medium);
+  transition: background-color 0.2s;
+  color: var(--color-neutral-foreground-1);
+  font-weight: 500;
+}
+
+a.contact-item:hover {
+  background: var(--color-subtle-background-hover);
+  text-decoration: none;
+}
+
+.contact-icon-wrapper {
+  color: var(--color-brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-cta {
+  padding: 0.75rem 2rem;
+  font-size: 1.125rem;
+}

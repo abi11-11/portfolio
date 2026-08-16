@@ -1,0 +1,44 @@
+installation:
+  version: 6.11.0
+  installDate: 2026-08-13T13:30:29.081Z
+  lastUpdated: 2026-08-13T13:30:29.081Z
+modules:
+  - name: core
+    version: 6.11.0
+    installDate: 2026-08-13T13:30:28.146Z
+    lastUpdated: 2026-08-13T13:30:29.062Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+  - name: bmm
+    version: 6.11.0
+    installDate: 2026-08-13T13:30:28.588Z
+    lastUpdated: 2026-08-13T13:30:29.065Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+  - name: bmb
+    version: v2.1.0
+    installDate: 2026-08-13T13:30:28.824Z
+    lastUpdated: 2026-08-13T13:30:29.072Z
+    source: external
+    npmPackage: bmad-builder
+    repoUrl: https://github.com/bmad-code-org/bmad-builder
+    channel: stable
+    sha: d54981a8ba3b990148256455ccf4e6c1cb4918f0
+  - name: bmad-loop
+    version: v0.9.1
+    installDate: 2026-08-13T13:30:28.877Z
+    lastUpdated: 2026-08-13T13:30:29.081Z
+    source: external
+    npmPackage: null
+    repoUrl: https://github.com/bmad-code-org/bmad-loop
+    channel: stable
+    sha: 67aa8028a22eb96962c7579a917b2fbea7f9475a
+ides:
+  - claude-code
+  - cursor
+  - github-copilot
+  - antigravity-cli
+  - gemini
+  - antigravity
